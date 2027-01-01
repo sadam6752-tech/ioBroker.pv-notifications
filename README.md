@@ -432,7 +432,7 @@ sadam6752@gmail.com
 
 MIT License
 
-Copyright (c) 2025-2026 Alex1808 via LLM: Qwen sadam6752@gmail.com
+Copyright (c) 2025-2027 Alex1808 via LLM: Qwen sadam6752@gmail.com
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
